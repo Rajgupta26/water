@@ -80,12 +80,15 @@ function scrollEffects(event){
   resumeFloating=setTimeout(()=>hero.classList.remove('scrolling'),180)
  }
  const offset=$('.cards').getBoundingClientRect().top/innerHeight
- const lift=reduce.matches?0:Math.min(Math.max(scrollY,0)*.13,innerWidth*.065,40)
+ const distance=reduce.matches?0:Math.max(scrollY,0)
+ const lift=Math.min(distance*.13,innerWidth*.065,40)
+ const portraitLift=mobile.matches?Math.min(distance*.32,hero.offsetHeight*.16):lift
  const introTop=intro.getBoundingClientRect().top
  const travel=Math.min(scrollY,innerHeight-introTop)
  const progress=Math.max(0,Math.min(1,travel/Math.min(innerHeight,hero.offsetHeight)))
  intro.style.setProperty('--intro-progress',reduce.matches?0:progress)
- hero.style.setProperty('--portrait-lift',-lift+'px')
+ hero.style.setProperty('--cutout-lift',-lift+'px')
+ hero.style.setProperty('--portrait-lift',-portraitLift+'px')
  document.body.classList.toggle('scrolled',scrollY>innerWidth*.16)
  const motion=reduce.matches?0:Math.max(-1,Math.min(1,offset))
  cards.forEach((c,i)=>c.style.translate='0 '+motion*[4,-4,6][i]+'vw')

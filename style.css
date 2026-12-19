@@ -17,10 +17,9 @@ nav{gap:2.2vw;color:#d4d5dd}
 section{text-align:center;position:relative;padding:7vw 0}
 .hero{height:100svh;min-height:51vw;overflow:hidden;padding:0}
 .hero>* , .plate,.flower,.intro canvas{position:absolute}
-.hero .portrait{translate:0 var(--portrait-lift,0px)}
 .hero :is(.plate,.flower,.polaroid,.latest){
  --bob:clamp(3px,.65vw,9px);
- translate:0 calc(var(--portrait-lift,0px) * var(--speed));
+ translate:0 calc(var(--cutout-lift,0px) * var(--speed));
  animation:float-cutout var(--period) ease-in-out var(--phase) infinite alternate;
 }
 .hero .plate{--speed:1.35;--period:2.4s;--phase:-.6s}
@@ -34,7 +33,7 @@ section{text-align:center;position:relative;padding:7vw 0}
 }
 h1,h2,h3,p{margin:0}
 h1{color:var(--coral);white-space:nowrap;top:var(--bar);width:100%;font-size:14.6vw;line-height:.89;letter-spacing:-.025em;padding-right:.065em;font-weight:750;transform:scaleX(.985);transform-origin:top}
-.portrait{bottom:-.25vw;left:50%;transform:translateX(-50%);height:calc(100% - 11.8vw);width:auto;max-height:48vw;filter:drop-shadow(0 5px 9px #0003)}
+.portrait{bottom:-.25vw;left:50%;transform:translate3d(-50%,var(--portrait-lift,0px),0);height:calc(100% - 11.8vw);width:auto;max-height:48vw;filter:drop-shadow(0 5px 9px #0003)}
 .plate{width:15%;left:4.75%;top:39.4%}
 .flower{width:9.52%;right:15%;top:35.1%}
 .polaroid{width:11.4%;left:13.2%;top:61%;padding:.73% .45% 1.25%;background:linear-gradient(125deg,#ebe8e3,white,#e9e7e4);rotate:7deg;box-shadow:0 5px 16px #0004}
