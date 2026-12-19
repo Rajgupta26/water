@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1833">
+<title>Varsha’s Day • Happy Birthday!</title>
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="birthday.js"></script>
+</head>
+<body id="top">
+<header><a class="brand" href="#top">Varsha’s Day</a><nav><a class="pill" href="#photos">Photodump</a><details class="mobile-menu">
+<summary>Menu</summary>
+<div><a href="#top">Varsha’s Day</a><a href="#snaps">Snaps</a><a href="#letter">Letter</a><a href="#wishes">Wishes</a><a href="#photos">Photodump</a></div>
+</details></nav></header>
+<main>
+<section class="hero">
+<h1>Varsha’s <span>Day</span></h1>
+<img class="plate" src="assets/plate.webp" alt="">
+<img class="flower" src="assets/flower.webp" alt="">
+<button class="polaroid" data-photo="4" aria-label="Open balcony photo"><img src="assets/4.webp" alt=""></button>
+<img class="portrait" width="1266" height="1243" fetchpriority="high" src="assets/pink.webp" alt="Varsha in a bright pink top">
+<a class="latest" href="#snaps"><b>Birthday girl</b><span><img src="assets/0.webp" alt="Varsha looking over her shoulder"></span>“It’s my day!”</a>
+</section>
+<section class="intro">
+<canvas data-cut="roof" aria-hidden="true"></canvas>
+<h2>Happy birthday,<br><em>Varsha!</em></h2>
+<p>A little birthday diary for you, filled with favourite photos and a few wishes for the year ahead.</p>
+</section>
+<section id="snaps" aria-label="Photos">
+<div class="cards">
+<button data-photo="6"><img loading="lazy" decoding="async" src="assets/6.webp" alt="Varsha on the rooftop">Golden hour on the roof</button>
+<button data-photo="0"><img loading="lazy" decoding="async" src="assets/0.webp" alt="Varsha in pink">That look back</button>
+<button data-photo="3"><img loading="lazy" decoding="async" src="assets/3.webp" alt="Three mirror selfies">One more for the camera</button>
+</div>
+<a class="pill" href="#photos">All the photos ↗</a>
+</section>
+<div class="paper">
+<section id="letter">
+<h2>Dear Varsha,<br><em>this one’s for you.</em></h2>
+<img loading="lazy" decoding="async" width="880" style="height:auto" height="1230" data-src="assets/mirror.webp" alt="Varsha taking a mirror selfie">
+<h2>I hope this year gives you a thousand reasons to smile <em>and someone to take the picture every time.</em></h2>
+<div class="note"><strong>With love,<br><em>on your birthday</em></strong><div>My favourite thing about these photos is how different they all feel. A quiet minute on a balcony, a whole photo shoot in a mirror, that last bit of light on the roof.<br><br>I hope you get to keep all those little moments this year. And when something really good happens, I hope your first thought is “I knew it would.”</div></div>
+</section>
+<section id="wishes">
+<h2>Birthday wishes<br><em>For the year ahead</em></h2>
+<div class="list">
+<button data-photo="5"><small>01</small>More slow mornings<span>Time to finish your chai while it’s still hot.</span><img loading="lazy" decoding="async" src="assets/5.webp" alt=""></button>
+<button data-photo="6"><small>02</small>More rooftop evenings<span>One more song before the sun disappears.</span><img loading="lazy" decoding="async" src="assets/6.webp" alt=""></button>
+<button data-photo="3"><small>03</small>More silly pictures<span>The kind you keep even when they’re blurry.</span><img loading="lazy" decoding="async" src="assets/3.webp" alt=""></button>
+<button data-photo="4"><small>04</small>More room to grow<span>Space to try the things you’ve been thinking about.</span><img loading="lazy" decoding="async" src="assets/4.webp" alt=""></button>
+<button data-photo="0"><small>05</small>More days like today<span>People making a fuss over you, just because.</span><img loading="lazy" decoding="async" src="assets/0.webp" alt=""></button>
+</div>
+</section>
+</div>
+<section class="quote">
+<img loading="lazy" decoding="async" class="plate" alt="" src="assets/plate.webp"><img loading="lazy" decoding="async" class="flower" alt="" src="assets/flower.webp">
+<h2><em>“</em>Bas aaj ke liye,<br>last slice <em>tumhara.</em></h2>
+<p>Okay, kal bhi.</p>
+</section>
+<section id="photos">
+<h2>Photodump<br><em>From the camera roll</em></h2>
+<p>Drag the photos around or tap one to open it.</p>
+<button id="shuffle">Shuffle the pile</button>
+<div class="pile"></div>
+</section>
+</main>
+<footer>
+<div><h3>One more time,<br><em>happy birthday, Varsha!</em></h3><div class="links"><a href="#snaps">Snaps</a><a href="#letter">Letter</a><a href="#wishes">Wishes</a><a href="#photos">Photodump</a></div><a href="#top">Back to the top ↑</a></div>
+<div class="bye"><span>Save me some cake?</span></div>
+</footer>
+<dialog aria-label="Photo viewer"><button aria-label="Close" class="close">×</button><button aria-label="Previous photo" class="prev">‹</button><img loading="lazy" decoding="async" alt="Varsha"><button aria-label="Next photo" class="next">›</button></dialog>
+</body></html>
